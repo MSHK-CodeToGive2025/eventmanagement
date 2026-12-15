@@ -20,7 +20,7 @@ export function UserMenu() {
   const handleLogout = () => {
     logout()
     setOpen(false)
-    navigate("/")
+    navigate("/home")
   }
 
   // Get display name based on identifier

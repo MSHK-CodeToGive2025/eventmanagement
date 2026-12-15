@@ -29,7 +29,7 @@ export default function SignUp() {
 
   useEffect(() => {
     if (!loading && isAuthenticated && !success) {
-      navigate("/", { replace: true })
+      navigate("/home", { replace: true })
     }
   }, [isAuthenticated, loading, navigate, success])
 
@@ -116,7 +116,7 @@ export default function SignUp() {
 
       // Redirect after a short delay
       setTimeout(() => {
-        navigate("/")
+        navigate("/home")
       }, 2000)
     } catch (err: any) {
       setError(err.message || "Failed to create account. Please try again.")

@@ -203,7 +203,7 @@ export default function MyRegistrations() {
       <div className="container mx-auto px-4 py-8">
         <div className="text-center py-12">
           <p className="text-red-600 mb-4">{error}</p>
-          <Button onClick={() => navigate("/")}>Back to Home</Button>
+          <Button onClick={() => navigate("/home")}>Back to Home</Button>
         </div>
       </div>
     )
@@ -217,7 +217,7 @@ export default function MyRegistrations() {
           <div>
             <Button
               variant="ghost"
-              onClick={() => navigate("/")}
+              onClick={() => navigate("/home")}
               className="mb-4"
             >
               <ArrowLeft className="h-4 w-4 mr-2" />

@@ -24,7 +24,7 @@ export default function SignIn() {
     // TODO: Add rememberMe: false when implementing cookie functionality
   })
 
-  const from = (location.state as any)?.from?.pathname || "/"
+  const from = (location.state as any)?.from?.pathname || "/home"
 
   useEffect(() => {
     if (!loading && isAuthenticated) {
